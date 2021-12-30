@@ -21,7 +21,6 @@ Do you think we're missing something? Suggest a new feature [here](https://githu
 
 ## Soft-Dependencies
  - **[PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)**
- - **[MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/)**
  - **[Vault](https://www.spigotmc.org/resources/vault.34315/)**
  - An economy plugin
 

@@ -214,3 +214,56 @@ An example to prestige your player for 200000$ and set his multiplier to 1.2 you
         '1':
           item: PAPER
 ```
+
+### Transaction command
+You can use the transaction command to do almost the same as inventory actions.  
+To prestige and add multiplier to a player you check this example:
+```yaml
+  gui:
+    '1':
+      item: EXPERIENCE_BOTTLE
+      title: "&c&lPrestige"
+      lores:
+        - "Multiplier %multiplier%"
+        - "Prestige %prestige%"
+        - "Next Prestige 1"
+        - "Next Multiplier 1.2"
+        - "Purchase next prestige level for $200000"
+      glow: false
+      show attributes: false
+      amount: 1
+      animated: true
+      animation: "wave"
+      colors:
+        - "#F3F8FA"
+        - "#A2CCE3"
+        - "#68A4C4"
+        - "#32627B"
+        - "#1E4356"
+      actions: [ ]
+      commands:
+        RIGHT:
+          - "killstreakmain transaction %player% 200000 prestige 1 0.2 true"
+        LEFT: [ ]
+        MIDDLE: [ ]
+      commands cooldown:
+        RIGHT: 10
+        LEFT: 0
+        MIDDLE: 0
+      frames:
+        '1':
+          item: PAPER
+```
+Command: `/hunter transaction <player> <funds> prestige <prestige> <multiplier> <global>`  
+`<funds>` Funds to be taken (double, example: 200000.20)  
+`<prestige>` Prestige levels to be added (integer, example: 1)  
+`multiplier` Multiplier to be added (double, example: 0.2)  
+`<global>` Send a global message or not (true/false)  
+
+Command: `/hunter transaction <player> <funds> buy <value>`  
+`<funds>` Funds to be taken (double, example: 200000.20)  
+`<value>` Item name from items.yml (string, example: test)  
+
+Command: `/hunter transaction <player> <funds> sell <value>`  
+`<funds>` Funds to be given (double, example: 200000.20)  
+`<value>` Item name from items.yml (string, example: test)  

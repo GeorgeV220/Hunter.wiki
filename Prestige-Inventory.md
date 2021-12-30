@@ -1,5 +1,7 @@
+Prestige inventory configurtion file name format: prestige_<number>.yml  
+Number = prestige level  
+If the prestige inventory configuration does not exist for a specific prestige level, the one closest to it will be used
 ## Prestige Inventory example
-
 ```yaml
 name: "&a&lInventory (%prestige_inventory%-%prestige_inventory_roman%)/%prestige%-%prestige_roman%"
 copy and dont touch: true
